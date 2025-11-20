@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صندوق التعليقات</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#667eea',
+                        secondary: '#764ba2',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4 bg-gradient-to-br from-primary to-secondary">
+    <div class="w-full max-w-md p-6 overflow-hidden bg-white shadow-2xl rounded-xl">
+        <h2 class="mb-6 text-2xl font-bold text-center text-gray-800">التعليقات</h2>
+        
+        <div class="flex flex-col gap-4">
+            <input id="inp1" class="w-full p-4 text-base transition-all border-2 border-gray-300 rounded-lg resize-y min-h-20 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/30" placeholder="اكتب تعليقك هنا..." ></input>
+            <button id="btn1" disabled  class="px-4 py-3 text-base font-bold text-white transition-all rounded-lg cursor-pointer bg-gradient-to-br from-primary to-secondary hover:shadow-lg hover:-translate-y-1">إرسال التعليق</button>
+        
+        <div class="mt-8 overflow-y-auto max-h-80">
+            <div class="p-4 mb-4 transition-colors border-l-4 rounded-lg bg-gray-50 border-primary hover:bg-gray-100">
+                <div id="text" class="mb-1 font-bold text-gray-800"> </div>
+            </div>
+          
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+</html>
